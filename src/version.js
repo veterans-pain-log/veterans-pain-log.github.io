@@ -2,4 +2,4 @@
 export const VERSION = '0.1.0';
 export const BUILD_DATE = '2026-12-20';
 // Public address of the source code. Empty until the repository exists.
-export const SOURCE_URL = '';
+export const SOURCE_URL = 'https://github.com/veterans-pain-log/veterans-pain-log.github.io';
