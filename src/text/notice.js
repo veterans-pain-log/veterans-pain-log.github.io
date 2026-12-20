@@ -1,0 +1,2 @@
+// Shown on the first screen and in About & Help. To be reviewed by a VSO before release.
+export const NOTICE = 'Veterans Pain Log is a free, open-source personal record-keeping tool made by a veteran for veterans. It is not affiliated with or endorsed by the Department of Veterans Affairs. It does not give medical or legal advice and does not file anything with VA. Your entries stay only on this device: you are responsible for keeping backups. Provided as-is, with no warranty. Talk to your VSO or accredited representative about your claim.';

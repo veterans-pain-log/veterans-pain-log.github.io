@@ -1,0 +1,9 @@
+# Private working notes: never publish.
+CLAUDE.md
+DESIGN.md
+.claude/
+# Never publish anyone's log.
+VPL-backup-*.json
+VPL-entries-*.csv
+Thumbs.db
+desktop.ini
